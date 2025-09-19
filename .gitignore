@@ -5,6 +5,18 @@ build/
 dist/
 wheels/
 *.egg-info
+.DS_store
 
 # Virtual environments
 .venv
+
+# Git keep
+data/*
+!data/.gitkeep
+database/*
+!database/.gitkeep
+
+# Else
+.env
+__marimo__/
+.ropeproject
