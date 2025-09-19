@@ -1,7 +1,21 @@
 [project]
-name = "used-gpt-oss-20b"
-version = "0.1.0"
-description = "Add your description here"
+name = "create-local-murag"
+version = "0.2.0"
+description = "ローカル環境でマルチモーダルRAGをつくる"
 readme = "README.md"
 requires-python = ">=3.11"
-dependencies = []
+dependencies = [
+    "marimo[recommended]>=0.15.5",
+    "langchain>=0.1.0",
+    "langchain-community>=0.0.20",
+    "langchain-ollama>=0.1.0",
+    "unstructured>=0.11.0",
+    "unstructured[pdf]>=0.11.0",
+    "chromadb>=0.4.0",
+    "pypdf>=3.17.0",
+    "pillow>=10.0.0",
+    "requests>=2.31.0",
+    "dotenv>=0.9.9",
+    "path>=17.1.1",
+    "tesseract>=0.1.3",
+]
